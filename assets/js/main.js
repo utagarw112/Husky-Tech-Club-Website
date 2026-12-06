@@ -11,12 +11,13 @@
   const INTEREST = 'https://tinyurl.com/whsclubinterest'; // Register / interest Google Form
   const DASH = 'https://clubs.hackclub.com/auth/member?join=UHUTP6'; // Hack Club Dashboard
   const NAV = [
+    ['index', 'Home'],
     ['about', 'About'],
     ['hackclub', 'HackClub'],
     ['curriculum', 'Curriculum'],
     ['outreach', 'Outreach'],
     ['meetings', 'Meetings'],
-    ['team', 'Officers'],
+    ['team', 'Leadership Team'],
     ['resources', 'Resources']
   ];
   const page = document.body.dataset.page || '';
@@ -224,5 +225,11 @@
     };
     s.addEventListener('pointerup', end);
     s.addEventListener('pointercancel', end);
+    s.addEventListener('click', () => {
+      if (on) return;
+      s.classList.remove('sticker-pop');
+      void s.offsetWidth;
+      s.classList.add('sticker-pop');
+    });
   });
 })();

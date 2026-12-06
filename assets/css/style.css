@@ -384,7 +384,8 @@ p {
 
 .btn-ghost {
   background: var(--ghost);
-  border-color: var(--ln2)
+  border-color: var(--ln2);
+  color: var(--tx)
 }
 
 .btn-ghost:hover {
@@ -1222,7 +1223,8 @@ details p {
 }
 
 .btn-ghost {
-  font-weight: 400
+  font-weight: 400;
+  color: var(--tx)
 }
 
 /* stickers (drag them on desktop!) */
@@ -1242,6 +1244,16 @@ details p {
 
 .stk:hover {
   scale: 1.12
+}
+
+.sticker-pop {
+  animation: sticker-pop .55s cubic-bezier(.2, 1.5, .4, 1)
+}
+
+@keyframes sticker-pop {
+  0% { rotate: var(--r, 0deg); scale: 1 }
+  45% { rotate: calc(var(--r, 0deg) + 12deg); scale: 1.22 }
+  100% { rotate: var(--r, 0deg); scale: 1 }
 }
 
 @media(pointer:fine) {

@@ -17,14 +17,32 @@ window.MEETINGS = [
   }, {
     date: '2026-10-28',
     time: 'During FLEX',
-    title: 'Boba-Drops Workshop',
+    title: 'Boba-Drops Workshop Starting',
     place: 'Room 92',
     desc: 'Week 2: Boba-Drops Workshop'
   }, {
-    date: '2026-11-03',
+    date: '2026-11-12',
     time: 'During FLEX',
-    title: 'Swirl Workshop',
+    title: 'Boba-Drops Workshop Continued',
     place: 'Room 92',
-    desc: 'Week 3: Swirl Workshop'
+    desc: 'Week 3: Boba-Drops Workshop Continuation'
+  }, {
+    date: '2026-11-19',
+    time: 'Online - Google Meet',
+    title: 'Boba-Drops Workshop Ending',
+    place: 'Room 92',
+    desc: 'Week 4: Boba-Drops Workshop Ending'
+  }, {
+    date: '2026-12-03',
+    time: 'During FLEX',
+    title: 'Sprig Workshop',
+    place: 'Library - Computer Lab',
+    desc: 'Week 5: Sprig Workshop'
+  }, {
+    date: '2026-12-10',
+    time: 'During FLEX',
+    title: 'Sprig Workshop Continued',
+    place: 'Library - Computer Lab',
+    desc: 'Week 6: Sprig Workshop Continuation'
   },
 ];
