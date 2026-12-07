@@ -561,6 +561,24 @@ p {
   background: var(--sf)
 }
 
+.ph.has:not(.round) {
+  aspect-ratio: auto;
+  padding: 0;
+  background: transparent
+}
+
+.ph.has:not(.round) img {
+  position: static;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: transparent
+}
+
+.hero-grid .ph.has:not(.round) {
+  aspect-ratio: auto
+}
+
 .ph.has {
   border-style: solid;
   border-color: var(--ln)
