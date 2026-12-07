@@ -7,7 +7,6 @@
      desc : optional details
    ========================================================== */
 window.MEETINGS = [
-  // SAMPLE ENTRIES: replace with real meetings
   {
     date: '2026-10-14',
     time: 'During FLEX:',

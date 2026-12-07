@@ -133,7 +133,7 @@
       .finally(() => setTimeout(() => b.innerHTML = label, 1600));
   }));
 
-  /* ---------- 7. Image slots: fill data-src on any .ph and it becomes a real image ---------- */
+  /* ---------- 7. Image slots ---------- */
   document.querySelectorAll('.ph[data-src]').forEach(ph => {
     const src = ph.dataset.src.trim();
     if (!src) return;
@@ -143,8 +143,9 @@
     img.onload = () => {
       ph.appendChild(img);
       ph.classList.add('has');
-    }; // stays a placeholder if the path is wrong
-    img.src = src;
+    };
+    img.onerror = () => ph.classList.add('has-error');
+    img.src = new URL(src, document.baseURI).href;
   });
 
   /* ---------- 8. Light / dark theme (saved in the browser; initial value is set in each page <head>) ---------- */
