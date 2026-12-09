@@ -38,7 +38,7 @@ window.MEETINGS = [
     place: 'Library - Computer Lab',
     desc: 'Week 5: Sprig Workshop'
   }, {
-    date: '2026-12-10',
+    date: '2026-12-11',
     time: 'During FLEX',
     title: 'Sprig Workshop Continued',
     place: 'Library - Computer Lab',
